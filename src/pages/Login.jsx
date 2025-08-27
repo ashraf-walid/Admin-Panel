@@ -104,7 +104,7 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900 flex items-center justify-center p-4 sm:p-6 lg:p-8 overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 flex items-center justify-center p-4 sm:p-6 lg:p-8 overflow-hidden">
       <div className="w-full max-w-md mx-auto">
         {/* Header */}
         <div className="text-center mb-6 sm:mb-8">
@@ -119,7 +119,7 @@ const Login = () => {
             <button
               className={`flex-1 py-2.5 sm:py-3 px-3 sm:px-4 rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 ${
                 mode === 'signin' 
-                  ? 'bg-blue-600 text-white shadow-lg' 
+                  ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white shadow-lg' 
                   : 'text-gray-300 hover:text-white hover:bg-gray-700/50'
               }`}
               onClick={() => handleModeChange('signin')}
@@ -131,7 +131,7 @@ const Login = () => {
             <button
               className={`flex-1 py-2.5 sm:py-3 px-3 sm:px-4 rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 ${
                 mode === 'signup' 
-                  ? 'bg-blue-600 text-white shadow-lg' 
+                  ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white shadow-lg' 
                   : 'text-gray-300 hover:text-white hover:bg-gray-700/50'
               }`}
               onClick={() => handleModeChange('signup')}
@@ -208,8 +208,8 @@ const Login = () => {
               type="submit"
               className={`w-full py-2.5 sm:py-3 px-4 rounded-xl font-semibold text-white transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900 text-sm sm:text-base ${
                 loading 
-                  ? 'bg-gray-600 cursor-not-allowed' 
-                  : 'bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 shadow-lg'
+                  ? 'bg-gray-700 cursor-not-allowed' 
+                  : 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 hover:from-blue-900 hover:to-gray-900 shadow-lg'
               }`}
               disabled={loading}
             >

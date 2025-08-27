@@ -51,8 +51,8 @@ const Navbar = () => {
                     to="/admin"
                     className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                       isActive('/admin')
-                        ? 'bg-purple-600 text-white shadow-lg'
-                        : 'text-purple-200 hover:text-purple-100 hover:bg-purple-500/20'
+                        ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white shadow-lg'
+                        : 'text-blue-200 hover:text-blue-100 hover:bg-blue-500/20'
                     }`}
                   >
                     Admin Panel
@@ -61,8 +61,8 @@ const Navbar = () => {
                     to="/users"
                     className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                       isActive('/users')
-                        ? 'bg-purple-600 text-white shadow-lg'
-                        : 'text-purple-200 hover:text-purple-100 hover:bg-purple-500/20'
+                        ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white shadow-lg'
+                        : 'text-blue-200 hover:text-blue-100 hover:bg-blue-500/20'
                     }`}
                   >
                     Manage Users
@@ -77,7 +77,7 @@ const Navbar = () => {
             {/* Admin Badge */}
             {isAdmin && (
               <div className="hidden sm:flex items-center">
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-500/20 text-blue-300 border border-blue-500/30">
                   <svg className="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clipRule="evenodd" />
                   </svg>
@@ -88,7 +88,7 @@ const Navbar = () => {
 
             {/* User Info */}
             <div className="hidden sm:flex items-center space-x-3">
-              <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
+              <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-blue-700 rounded-full flex items-center justify-center">
                 <span className="text-white text-sm font-semibold">
                   {currentUser.email?.charAt(0).toUpperCase() || 'U'}
                 </span>
@@ -161,8 +161,8 @@ const Navbar = () => {
                     to="/admin"
                     className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                       isActive('/admin')
-                        ? 'bg-purple-600 text-white'
-                        : 'text-purple-200 hover:text-purple-100 hover:bg-purple-500/20'
+                        ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white'
+                        : 'text-blue-200 hover:text-blue-100 hover:bg-blue-500/20'
                     }`}
                     onClick={() => setIsMenuOpen(false)}
                   >
@@ -172,8 +172,8 @@ const Navbar = () => {
                     to="/users"
                     className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
                       isActive('/users')
-                        ? 'bg-purple-600 text-white'
-                        : 'text-purple-200 hover:text-purple-100 hover:bg-purple-500/20'
+                        ? 'bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 text-white'
+                        : 'text-blue-200 hover:text-blue-100 hover:bg-blue-500/20'
                     }`}
                     onClick={() => setIsMenuOpen(false)}
                   >
@@ -186,7 +186,7 @@ const Navbar = () => {
             {/* Mobile User Info */}
             <div className="mt-4 pt-4 border-t border-white/20">
               <div className="flex items-center space-x-3">
-                <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center">
+                <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-blue-900 rounded-full flex items-center justify-center">
                   <span className="text-white text-sm font-semibold">
                     {currentUser.email?.charAt(0).toUpperCase() || 'U'}
                   </span>
@@ -199,7 +199,7 @@ const Navbar = () => {
                     {currentUser.email}
                   </p>
                   {isAdmin && (
-                    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-purple-500/20 text-purple-300 border border-purple-500/30 mt-1">
+                    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-blue-500/20 text-blue-300 border border-blue-500/30 mt-1">
                       Admin
                     </span>
                   )}

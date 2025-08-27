@@ -8,7 +8,7 @@ const ProtectedRoute = ({ children, requireAdmin = false }) => {
   // انتظار التحقق من حالة المصادقة
   if (!isAuthChecked) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 flex items-center justify-center">
         <div className="text-white text-xl">Loading...</div>
       </div>
     );

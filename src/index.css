@@ -106,11 +106,11 @@ html {
 
 /* Button hover effects */
 .btn-primary {
-  @apply bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900;
+  @apply bg-gradient-to-br from-gray-900 via-blue-900 to-gray-800 hover:from-blue-900 hover:to-gray-900 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-gray-900;
 }
 
 .btn-secondary {
-  @apply bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-white/50;
+  @apply bg-gray-800/80 hover:bg-gray-900/80 border border-gray-700 text-gray-200 font-semibold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-gray-500/50;
 }
 
 /* Input styles */
@@ -129,7 +129,7 @@ html {
 
 /* Text utilities */
 .text-gradient {
-  @apply bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent;
+  @apply bg-gradient-to-r from-blue-400 to-blue-400 bg-clip-text text-transparent;
 }
 
 /* Responsive utilities */
